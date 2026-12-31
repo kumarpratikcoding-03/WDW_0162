@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 15 - Form Elements</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    fieldset { max-width: 460px; padding: 16px 20px; border: 1px solid #777; }
+    legend { font-weight: bold; padding: 0 6px; }
+    .row { margin-bottom: 12px; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    .row > label:first-child, .label-title { min-width: 90px; }
+    input[type="text"], input[type="email"], input[type="password"], input[type="date"] {
+      padding: 6px 8px;
+      width: 240px;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <div class="row">
+        <label for="name">Name:</label>
+        <input id="name" name="name" type="text">
+      </div>
+
+      <div class="row">
+        <label for="email">Email:</label>
+        <input id="email" name="email" type="email">
+      </div>
+
+      <div class="row">
+        <label for="password">Password:</label>
+        <input id="password" name="password" type="password">
+      </div>
+
+      <div class="row">
+        <span class="label-title">Gender:</span>
+        <label><input type="radio" name="gender" value="male"> Male</label>
+        <label><input type="radio" name="gender" value="female"> Female</label>
+      </div>
+
+      <div class="row">
+        <span class="label-title">Hobbies:</span>
+        <label><input type="checkbox" name="hobbies" value="reading"> Reading</label>
+        <label><input type="checkbox" name="hobbies" value="coding"> Coding</label>
+      </div>
+
+      <div class="row">
+        <label for="dob">DOB:</label>
+        <input id="dob" name="dob" type="date">
+      </div>
+    </fieldset>
+  </form>
+</body>
+</html>

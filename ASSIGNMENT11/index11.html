@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 11 - Accessibility</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+    }
+    .skip-link:focus {
+      position: static;
+      display: inline-block;
+      margin-bottom: 10px;
+      background: #003399;
+      color: #fff;
+      padding: 6px 10px;
+    }
+    nav a { margin-right: 10px; }
+    .search-bar { display: flex; align-items: center; gap: 6px; margin: 16px 0; }
+    .search-bar img { width: 220px; height: 34px; border: 1px solid #999; }
+    .field-row { margin-top: 12px; }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <nav aria-label="Utility navigation">
+      <a href="#home">Home</a>
+      <a href="#help">Help</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Accessible Page</h1>
+
+    <div class="search-bar">
+      <img src="search-banner.png" alt="Site search banner">
+      <button type="button" aria-label="Clear search">X</button>
+    </div>
+
+    <form class="field-row" role="search">
+      <label for="search-input">Search:</label>
+      <input id="search-input" type="search" name="q">
+    </form>
+  </main>
+</body>
+</html>

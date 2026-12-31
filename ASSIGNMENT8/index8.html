@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 8 - Links &amp; Images</title>
+  <style>
+    body { font-family: "Times New Roman", serif; margin: 24px; }
+    .link-stack a { display: block; margin-bottom: 6px; }
+    .logo-box { margin: 12px 0 320px; }
+    .logo-box img { width: 120px; height: 70px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <p id="top">Links demo</p>
+  <div class="link-stack">
+    <a href="https://example.com" target="_blank" rel="noopener noreferrer">External link</a>
+    <a href="#bottom">Jump to bottom</a>
+    <a href="mailto:admissions@college.edu">Email us</a>
+  </div>
+
+  <div class="logo-box">
+    <img src="logo.png" alt="Logo" width="120" height="70">
+  </div>
+
+  <p id="bottom">Bottom. <a href="#top">Back to top</a></p>
+</body>
+</html>

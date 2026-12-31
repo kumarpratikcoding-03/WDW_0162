@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Assignment 4 - Semantic vs Non-Semantic</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 24px; }
+    header, nav, main, section, aside, footer {
+      border: 1px solid #888;
+      padding: 12px;
+      margin-bottom: 10px;
+    }
+    nav a { margin-right: 12px; }
+    .comparison { margin-top: 28px; opacity: 0.9; }
+    .box { border: 1px dashed #666; padding: 10px; margin-bottom: 8px; }
+  </style>
+</head>
+<body>
+  <!-- Semantic Layout -->
+  <header>
+    <h1>College Portal</h1>
+    <nav aria-label="Primary">
+      <a href="#courses">Home</a>
+      <a href="#courses">Courses</a>
+    </nav>
+  </header>
+
+  <main id="courses">
+    <section>
+      <h2>Admission Open</h2>
+      <p>Apply before 30 June.</p>
+    </section>
+    <aside>
+      <p>Notice: Library closed Sunday.</p>
+    </aside>
+  </main>
+
+  <footer>
+    <p>2026 College</p>
+  </footer>
+
+  <!-- Non-Semantic (div) Comparison -->
+  <section class="comparison">
+    <h2>Non-Semantic (&lt;div&gt;) Comparison</h2>
+    <div class="box">College Portal — Home Courses</div>
+    <div class="box">Admission Open — Apply before 30 June.</div>
+    <div class="box">Notice: Library closed Sunday.</div>
+    <div class="box">2026 College</div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ABC College Admission 2026</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      color: #111;
+      background: #fff;
+    }
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+    header {
+      background: #13257a;
+      color: #fff;
+      padding: 24px 16px;
+      text-align: center;
+    }
+    header h1 { margin: 0; font-size: 2rem; }
+    main { padding: 24px 0; }
+    h2 { margin-top: 0; }
+    .table-wrap { overflow-x: auto; margin-bottom: 24px; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+    caption { margin-bottom: 6px; font-size: 0.95rem; }
+    th, td {
+      border: 1px solid #b5b9c4;
+      padding: 8px 12px;
+      text-align: left;
+    }
+    thead th { background: #e8ecf7; }
+    fieldset {
+      border: 1px solid #777;
+      padding: 18px 20px;
+    }
+    legend { padding: 0 6px; }
+    .field { margin-bottom: 14px; }
+    label { display: block; margin-bottom: 5px; }
+    input, select, textarea {
+      padding: 7px 8px;
+      font-family: inherit;
+      font-size: 1rem;
+    }
+    input[type="text"], input[type="email"] { width: 320px; max-width: 100%; }
+    textarea { width: 100%; height: 110px; }
+    button { padding: 8px 16px; cursor: pointer; }
+    footer {
+      background: #13257a;
+      color: #fff;
+      text-align: center;
+      padding: 14px 16px;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>ABC College Admission 2026</h1>
+  </header>
+
+  <main class="container">
+    <section aria-labelledby="courses-heading">
+      <h2 id="courses-heading">Courses and Fees</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Available Courses</caption>
+          <thead>
+            <tr>
+              <th scope="col">Course</th>
+              <th scope="col">Seats</th>
+              <th scope="col">Fees</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>B.Tech CSE</td>
+              <td>120</td>
+              <td>&#8377;90,000</td>
+            </tr>
+            <tr>
+              <td>BCA</td>
+              <td>60</td>
+              <td>&#8377;45,000</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading" class="sr-only">Application Form</h2>
+      <form action="submit.php" method="post">
+        <fieldset>
+          <legend>Application Form</legend>
+
+          <div class="field">
+            <label for="adm-name">Name:</label>
+            <input id="adm-name" name="name" type="text" required>
+          </div>
+
+          <div class="field">
+            <label for="adm-email">Email:</label>
+            <input id="adm-email" name="email" type="email" required>
+          </div>
+
+          <div class="field">
+            <label for="adm-course">Course:</label>
+            <select id="adm-course" name="course">
+              <option value="B.Tech CSE" selected>B.Tech CSE</option>
+              <option value="BCA">BCA</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="adm-statement">Statement:</label>
+            <textarea id="adm-statement" name="statement" required></textarea>
+          </div>
+
+          <button type="submit">Apply</button>
+        </fieldset>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    &copy; 2026 ABC College
+  </footer>
+</body>
+</html>
