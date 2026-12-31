@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-9">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Student Profile Card</title>
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #d0ec31, #08ff14);
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.card {
+    width: 360px;
+    max-width: 100%;
+    background: #f1fbff;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.profile-photo {
+    width: 140px;
+    height: 170px;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #3ab4e9;
+    background: #d5eaf3;
+}
+
+.name {
+    background: #34516b;
+    color: white;
+    padding: 10px;
+    border-radius: 6px;
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.details {
+    text-align: left;
+    padding: 0 8px;
+    font-size: 16px;
+    overflow-wrap: anywhere;
+}
+
+.details p {
+    margin: 14px 0;
+}
+
+.icon {
+    display: inline-block;
+    width: 28px;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #9cb6c4;
+}
+
+.about-title {
+    background: #c4e1ed;
+    color: #243e50;
+    padding: 9px;
+    border-radius: 6px;
+    margin: 15px 0 10px;
+    font-size: 21px;
+}
+
+.about {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #263c4a;
+}
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+    
+    <img src="WhatsApp Image 2026-12-30 at 1.18.51 AM.jpeg"
+         class="profile-photo">
+
+    
+    <h2 class="name">Pratik Sahu</h2>
+
+    <div class="details">
+
+        
+        <p><span class="icon">▣</span>
+            <b>Roll No:</b> 2026B02310162
+        </p>
+
+        
+        <p><span class="icon">🎓</span>
+            <b>Branch:</b> ELCE
+        </p>
+
+        
+        <p><span class="icon">✉</span>
+            <b>Email:</b> kpratik@gmail.com
+        </p>
+
+    </div>
+
+    <hr>
+
+    <h3 class="about-title">About Me</h3>
+
+    <!-- Write about yourself -->
+    <p class="about">
+        Passionate about coding and learning new technologies.
+    </p>
+
+</div>
+
+</body>
+</html>
